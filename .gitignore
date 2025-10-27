@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# PyCharm project settings
+.idea/
+
+# Python cache files
+__pycache__/
+
+# Old local test file
+translator_app.py
+

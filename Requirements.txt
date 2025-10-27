@@ -1,0 +1,8 @@
+Fastapi
+uvicorn
+pydantic
+transformers
+torch
+streamlit
+requests
+warnings
